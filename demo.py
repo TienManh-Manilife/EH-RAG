@@ -11,6 +11,7 @@ docker compose run --rm --no-deps `
     --server.port=8501 `
     --browser.gatherUsageStats=false
 
+Sau đó truy cập http://localhost:8502 trong trình duyệt.
 
 """
 from __future__ import annotations
@@ -3742,28 +3743,23 @@ def main():
     # Compact header
     # --------------------------------------------------------
 
-    st.markdown(
+    st.html(
         """
         <div class="hero">
-
             <div class="eyebrow">
-                INT3501 · NHÓM 1 · SERVICE INTELLIGENCE
+                INT3501 2 · NHÓM 1 · SERVICE INTELLIGENCE
             </div>
 
             <h1>EH-RAG Live Service Lab</h1>
 
             <p>
-                Evidence-aware Hybrid Retrieval-Augmented
-                Generation
+                Evidence-aware Hybrid Retrieval-Augmented Generation
                 &nbsp; | &nbsp;
                 Human–AI Service Collaboration
             </p>
-
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
-
     # --------------------------------------------------------
     # Backend connection
     # --------------------------------------------------------
